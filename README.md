@@ -57,6 +57,12 @@ RISKS
   - FILTER on the weapon slots lets you put any weapon in any slot. That is there for experiments.
 
 
+SUPPORT NORFTECH
+  If you like my work, consider supporting me on Ko-fi: https://ko-fi.com/fatchippyman
+
+  Every donation goes straight to Norftech R&D (mostly chippy teas). Up the Norf.
+
+
 CHECKING THIS COPY
   - Compare files with SHA256SUMS.txt, for example:   certutil -hashfile "HD2 Mod Tools.exe" SHA256
   - Rebuild the .exe from launcher\ with build.sh (mingw-w64 gcc 13): no timestamp is written, so the result is
