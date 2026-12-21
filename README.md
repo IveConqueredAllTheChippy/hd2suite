@@ -1,7 +1,8 @@
-HD2 Mod Tools 0.3.2  (hd2suite)
+HD2 Mod Tools 0.4.0  (hd2suite)
 ===============================
 A loadout editor for the Helldivers 2 profile save, testament_new.sav: armor, helmet, cape, weapons, stratagems,
 booster, body type, voice, victory pose, player card and title, picked from lists with pictures.
+New in 0.4.0: names updated from the game data of 2026-12-10, and a LAB (BETA) tab for experiments (see RISKS).
 Unofficial and fan-made; see CREDITS.txt. Use it at your own risk and read RISKS below first.
 
 
@@ -52,9 +53,14 @@ RISKS
   - The game checks the save. If it does not accept a save, it throws it away and starts a default profile.
     Your backups are in hd2suite\backups\: copy one back (game and Steam closed) to return to it.
   - Ownership is decided by the server, not by the save. Writing an item the account does not own has usually
-    ended with the game resetting the save. "(!)" in a list means "never used on this profile, so unknown".
+    ended with the game resetting the save. "(!)" in a list means "never seen in this profile's menus, so unknown".
   - The cloud copy needs the steps the program shows (Steam Cloud off, Steam closed), or Steam overwrites it.
   - FILTER on the weapon slots lets you put any weapon in any slot. That is there for experiments.
+  - New in 0.4.0: the LAB (BETA) tab, last button in the side panel, edits things that are NOT battle tested yet
+    (emote wheel, vehicle skins). Its "APPLY TO SAVE (EXPERIMENTAL)" has the same checks and backup as LOADOUT,
+    but nobody has loaded such an edited save in the game yet. "EXPORT COPY" writes a copy and leaves your save alone.
+    The other LAB pages only read: seen lists, profile data, a report of the whole save, and a compare of two saves.
+    Emotes have no pictures in this version.
 
 
 SUPPORT NORFTECH

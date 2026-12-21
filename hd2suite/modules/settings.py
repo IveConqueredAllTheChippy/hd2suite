@@ -14,7 +14,7 @@ FOLDERS = [('backups', 'Backups', 'Every save is copied here before it is replac
            ('images', 'Pictures', 'Shown on the tiles: <item id>.png, or <slot>s\\<item name>.png (titles\\cadet.png); perks\\<perk name>.png.'),
            ('dumps', 'Dumps', 'Where DUMP writes .bin / .txt / .json / .csv files.')]
 SWITCHES = [('show_mission_fields', 'Show mission fields (stratagems, booster) when the editor starts'),
-            ('warn_not_used_before', 'Warn before writing an item that was never used on the profile')]
+            ('warn_not_used_before', 'Warn before writing an item the profile has never seen in its menus')]
 
 
 class SettingsPage(ttk.Frame):

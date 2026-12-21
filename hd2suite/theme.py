@@ -42,6 +42,7 @@ def apply_style(root):
         s.configure(n, fieldbackground=FIELD, background=LINE, foreground=TEXT, bordercolor=LINE, lightcolor=LINE,
                     darkcolor=LINE, arrowcolor=YELLOW, insertcolor=TEXT, padding=2)
     s.map('TCombobox', fieldbackground=[('readonly', FIELD)], foreground=[('readonly', TEXT)])
+    s.configure('Vertical.TScrollbar', background=LINE, troughcolor=PANEL, bordercolor=PANEL, arrowcolor=YELLOW, lightcolor=LINE, darkcolor=LINE)
     root.option_add('*TCombobox*Listbox.background', FIELD); root.option_add('*TCombobox*Listbox.foreground', TEXT)
     root.option_add('*TCombobox*Listbox.selectBackground', YELLOW); root.option_add('*TCombobox*Listbox.selectForeground', '#111')
     return s

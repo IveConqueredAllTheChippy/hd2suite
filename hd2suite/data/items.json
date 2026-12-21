@@ -1,6 +1,6 @@
 {
-"note": "ids for the Helldivers 2 loadout save editor. kits / weapons / stratagems: from the game tables. misc: names per kind (community list helldivers-2/json, wiki names, save tests); which ids exist per kind is in item_types.json. A trailing \" ?\" on a name = placed by position only, not confirmed. other: names whose kind is unknown.",
-"built": "2026-11-12",
+"note": "ids for the Helldivers 2 loadout save editor. kits / weapons / stratagems: from the game tables. misc: names per kind (community list helldivers-2/json, wiki names, save tests); which ids exist per kind is in item_types.json. A trailing \" ?\" on a name = placed by position only, not confirmed; \" *\" = name read from a game file name (picture or name hash), not the menu text. other: names whose kind is unknown.",
+"built": "2026-11-12; names added 2026-12-21 from the public item list names (\" ?\" = unverified); 2026-12-21 b: names from the 2026-12-10 game catalogue (Filediver gamestats), voice menu order from an in-game test, game.dll card/emote textures, booster name hashes (\" *\" = name read from a game file name, not the menu text)",
 "game": "b26251122 tables",
 "kits": {
 "530315896": {
@@ -2534,6 +2534,66 @@
 "name": "BFM-220 Ironclad",
 "passive": "",
 "rarity": "Common"
+},
+"1813909228": {
+"kind": "Armor",
+"name": "PS-01 Interplanetary Soldier",
+"passive": "PERSONAL SHIELD",
+"rarity": "Common"
+},
+"1622418286": {
+"kind": "Armor",
+"name": "PS-26 Death Commando",
+"passive": "PERSONAL SHIELD",
+"rarity": "Common"
+},
+"3572230808": {
+"kind": "Cape",
+"name": "Conqueror's Mantle",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"2546031410": {
+"kind": "Cape",
+"name": "Herald of Death",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"2068023776": {
+"kind": "Cape",
+"name": "Reckoning's Cheer Deluxe",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"1091031176": {
+"kind": "Helmet",
+"name": "B-01 Tactical",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"3692911285": {
+"kind": "Helmet",
+"name": "B-01 Tactical",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"2448276423": {
+"kind": "Helmet",
+"name": "PS-01 Interplanetary Soldier",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"4221359661": {
+"kind": "Helmet",
+"name": "PS-26 Death Commando",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
+},
+"637919067": {
+"kind": "Helmet",
+"name": "PS-26 Death Commando",
+"passive": "STANDARD ISSUE",
+"rarity": "Common"
 }
 },
 "weapons": {
@@ -2549,7 +2609,7 @@
 },
 "2518036308": {
 "type": "SidearmWeapon",
-"name": "Stun Lance",
+"name": "CQC-19 Stun Lance",
 "entity": "stun_spear"
 },
 "1794436168": {
@@ -2559,37 +2619,37 @@
 },
 "932374702": {
 "type": "ThrowableWeapon",
-"name": "Anti-Tank Seeker",
+"name": "G-60 Anti-Tank Seeker",
 "entity": "at_self_destruct_drone"
 },
 "1875465746": {
 "type": "Backpack",
-"name": "K-9",
+"name": "AX/ARC-3 K-9",
 "entity": "guard_dog_stun_backpack"
 },
 "3478892931": {
 "type": "PrimaryWeapon",
-"name": "Accelerator Rifle",
+"name": "PLAS-39 Accelerator Rifle",
 "entity": "sniper_rifle_helghast"
 },
 "309178703": {
 "type": "PrimaryWeapon",
-"name": "Double-Edge Sickle",
+"name": "LAS-17 Double-Edge Sickle",
 "entity": "laser_rifle_long_hotshot"
 },
 "2232989803": {
 "type": "SupportWeapon",
-"name": "Commando",
+"name": "MLS-4X Commando",
 "entity": "laser_guided_missile_launcher"
 },
 "4255545685": {
 "type": "Backpack",
-"name": "Portable Hellbomb",
+"name": "B-100 Portable Hellbomb",
 "entity": "bomb_backpack"
 },
 "3455841218": {
 "type": "SupportWeapon",
-"name": "Maxigun",
+"name": "M-1000 Maxigun",
 "entity": "minigun"
 },
 "2877510587": {
@@ -2604,7 +2664,7 @@
 },
 "931633769": {
 "type": "PrimaryWeapon",
-"name": "Sweeper",
+"name": "SG-97 Sweeper",
 "entity": "pump_shotgun_trench"
 },
 "375014954": {
@@ -2614,22 +2674,22 @@
 },
 "2232169940": {
 "type": "PrimaryWeapon",
-"name": "Hyena",
+"name": "R-4 Hyena",
 "entity": "marksman_rifle_drake"
 },
 "1474696864": {
 "type": "PrimaryWeapon",
-"name": "Arbitrator",
+"name": "AR-11 Arbitrator",
 "entity": "assault_rifle_risk"
 },
 "2007887745": {
 "type": "SupportWeapon",
-"name": "Airburst Rocket Launcher",
+"name": "RL-77 Airburst Rocket Launcher",
 "entity": "air_burst_rocket_launcher"
 },
 "1028872423": {
 "type": "Backpack",
-"name": "Ballistic Shield Backpack",
+"name": "SH-20 Ballistic Shield Backpack",
 "entity": "ballistic_shield_backpack"
 },
 "725205791": {
@@ -2644,7 +2704,7 @@
 },
 "2564789309": {
 "type": "PrimaryWeapon",
-"name": "Assault Rifle",
+"name": "MA5C Assault Rifle",
 "entity": "assault_rifle_nacho"
 },
 "3219107289": {
@@ -2669,37 +2729,37 @@
 },
 "4133671573": {
 "type": "SupportWeapon",
-"name": "Entrenchment Tool",
+"name": "CQC-72 Entrenchment Tool",
 "entity": "survival_shovel"
 },
 "875551083": {
 "type": "SupportWeapon",
-"name": "Autocannon",
+"name": "AC-8 Autocannon",
 "entity": "automatic_cannon"
 },
 "861637146": {
 "type": "SidearmWeapon",
-"name": "Ultimatum",
+"name": "GP-20 Ultimatum",
 "entity": "pistol_cricket"
 },
 "1313198083": {
 "type": "Backpack",
-"name": "Shield Generator Pack",
+"name": "SH-32 Shield Generator Pack",
 "entity": "energy_shield_backpack"
 },
 "3623018063": {
 "type": "PrimaryWeapon",
-"name": "Pacifier",
+"name": "AR-32 Pacifier",
 "entity": "assault_rifle_karbin"
 },
 "3253029690": {
 "type": "Backpack",
-"name": "Warp Pack",
+"name": "LIFT-182 Warp Pack",
 "entity": "displacement_backpack"
 },
 "2700946317": {
 "type": "Backpack",
-"name": "Guard Dog",
+"name": "AX/AR-23 Guard Dog",
 "entity": "drone_assault_rifle_backpack"
 },
 "1084288106": {
@@ -2709,7 +2769,7 @@
 },
 "3869545997": {
 "type": "ThrowableWeapon",
-"name": "G-12 Thermite Grenade",
+"name": "G-123 Thermite",
 "entity": "sticky_grenade"
 },
 "339272294": {
@@ -2724,12 +2784,12 @@
 },
 "3078242205": {
 "type": "SupportWeapon",
-"name": "Railgun",
+"name": "RS-422 Railgun",
 "entity": "railgun"
 },
 "2011243293": {
 "type": "PrimaryWeapon",
-"name": "Stoker",
+"name": "SMG/FLAM-34 Stoker",
 "entity": "smg_flamer"
 },
 "1092582811": {
@@ -2739,27 +2799,27 @@
 },
 "4152191751": {
 "type": "SupportWeapon",
-"name": "Sterilizer",
+"name": "TX-41 Sterilizer",
 "entity": "chem_gun"
 },
 "3388344762": {
 "type": "SidearmWeapon",
-"name": "Ombudsman",
+"name": "P-41 Ombudsman",
 "entity": "revolver_pistol_long"
 },
 "4243413869": {
 "type": "Backpack",
-"name": "Dog Breath",
+"name": "AX/TX-13 Dog Breath",
 "entity": "drone_gas_projector_backpack"
 },
 "3806884545": {
 "type": "ThrowableWeapon",
-"name": "Caltrops",
+"name": "G-11 Caltrops",
 "entity": "caltrops_grenade"
 },
 "3228109421": {
 "type": "ThrowableWeapon",
-"name": "Immolation",
+"name": "G-8 Immolation",
 "entity": "molotov_grenade"
 },
 "1182300424": {
@@ -2774,7 +2834,7 @@
 },
 "3744531484": {
 "type": "SupportWeapon",
-"name": "Break-Action Shotgun",
+"name": "SG-88 Break-Action Shotgun",
 "entity": "shotgun_doublebarrel"
 },
 "2918647117": {
@@ -2784,12 +2844,12 @@
 },
 "1639574879": {
 "type": "ThrowableWeapon",
-"name": "Pineapple",
+"name": "G-7 Pineapple",
 "entity": "cluster_frag_grenade"
 },
 "539671360": {
 "type": "PrimaryWeapon",
-"name": "Gallant",
+"name": "SMG-203 Gallant",
 "entity": "smg_solvent"
 },
 "2811723672": {
@@ -2799,17 +2859,17 @@
 },
 "153819019": {
 "type": "SupportWeapon",
-"name": "De-Escalator",
+"name": "GL-52 De-Escalator",
 "entity": "grenade_launcher_tactical"
 },
 "14345846": {
 "type": "SupportWeapon",
-"name": "Stalwart",
+"name": "M-105 Stalwart",
 "entity": "0xd53ee03481ae73fd"
 },
 "1339288659": {
 "type": "ThrowableWeapon",
-"name": "Melta Mine",
+"name": "G/40-K Melta Mine",
 "entity": "mine_shark"
 },
 "924530093": {
@@ -2819,12 +2879,12 @@
 },
 "2140866400": {
 "type": "SupportWeapon",
-"name": "Epoch",
+"name": "PLAS-45 Epoch",
 "entity": "plasma_blaster"
 },
 "4146034362": {
 "type": "SupportWeapon",
-"name": "Nova",
+"name": "LAS-44 Nova",
 "entity": "laser_rifle_ion"
 },
 "1321109120": {
@@ -2839,7 +2899,7 @@
 },
 "838686177": {
 "type": "PrimaryWeapon",
-"name": "Censor",
+"name": "R-72 Censor",
 "entity": "marksman_rifle_justice"
 },
 "1733110979": {
@@ -2854,22 +2914,22 @@
 },
 "1440244352": {
 "type": "Backpack",
-"name": "Rover",
+"name": "AX/LAS-5 Rover",
 "entity": "drone_laser_rifle_backpack"
 },
 "2979303494": {
 "type": "PrimaryWeapon",
-"name": "Evictor",
+"name": "GL-15 Evictor",
 "entity": "pump_grenade_launcher"
 },
 "992079466": {
 "type": "SupportWeapon",
-"name": "Arc Thrower",
+"name": "ARC-3 Arc Thrower",
 "entity": "arc_thrower"
 },
 "1934208922": {
 "type": "PrimaryWeapon",
-"name": "Punisher fire of liberty",
+"name": "SG-8F Punisher fire of liberty",
 "entity": "pump_shotgun_flm"
 },
 "1462250732": {
@@ -2879,22 +2939,22 @@
 },
 "2018836169": {
 "type": "SidearmWeapon",
-"name": "Pistol",
+"name": "M6C/SOCOM Pistol",
 "entity": "pistol_nacho"
 },
 "272480476": {
 "type": "Backpack",
-"name": "Directional Shield",
+"name": "SH-51 Directional Shield",
 "entity": "directional_energy_shield_backpack"
 },
 "2112173638": {
 "type": "PrimaryWeapon",
-"name": "Shear",
+"name": "LAS-22 Shear",
 "entity": "laser_rifle_charge"
 },
 "519340933": {
 "type": "Backpack",
-"name": "C4 Pack",
+"name": "B/MD C4 Pack",
 "entity": "c4_charge_backpack"
 },
 "3866352840": {
@@ -2904,7 +2964,7 @@
 },
 "533318241": {
 "type": "SupportWeapon",
-"name": "Heavy Machine Gun",
+"name": "MG-206 Heavy Machine Gun",
 "entity": "heavy_mg"
 },
 "4108040377": {
@@ -2924,12 +2984,12 @@
 },
 "3344526787": {
 "type": "PrimaryWeapon",
-"name": "Assault Rifle",
+"name": "StA-52 Assault Rifle",
 "entity": "assault_rifle_helghast"
 },
 "2173315377": {
 "type": "SidearmWeapon",
-"name": "Entrenchment Tool",
+"name": "CQC-72 Entrenchment Tool",
 "entity": "survival_shovel_trench"
 },
 "2340232366": {
@@ -2939,17 +2999,17 @@
 },
 "4010403312": {
 "type": "Backpack",
-"name": "MEDIC BACKPACK",
+"name": "SH-20 MEDIC BACKPACK",
 "entity": "medic_backpack"
 },
 "1639485025": {
 "type": "PrimaryWeapon",
-"name": "Liberator Legacy",
+"name": "AR-23L Liberator Legacy",
 "entity": "assault_rifle_legacy"
 },
 "890972990": {
 "type": "SupportWeapon",
-"name": "W.A.S.P. Launcher",
+"name": "StA-X3 W.A.S.P. Launcher",
 "entity": "faf_missile_launcher_helghast"
 },
 "2640366401": {
@@ -2964,32 +3024,32 @@
 },
 "189227448": {
 "type": "ThrowableWeapon",
-"name": "Giga Grenade",
+"name": "G-48 Giga Grenade",
 "entity": "at_explosive_grenade"
 },
 "774795224": {
 "type": "SupportWeapon",
-"name": "Meltagun",
+"name": "40-K Meltagun",
 "entity": "energy_weapon_shark"
 },
 "3923676543": {
 "type": "SupportWeapon",
-"name": "Spear",
+"name": "FAF-14 Spear",
 "entity": "faf_missile_launcher"
 },
 "358989959": {
 "type": "SidearmWeapon",
-"name": "Missile Pistol",
+"name": "P-33 Missile Pistol",
 "entity": "smart_pistol_missile"
 },
 "3330450692": {
 "type": "SupportWeapon",
-"name": "Breaching Hammer",
+"name": "CQC-20 Breaching Hammer",
 "entity": "sledge_hammer"
 },
 "1625792993": {
 "type": "ThrowableWeapon",
-"name": "Urchin",
+"name": "G-109 Urchin",
 "entity": "sticky_stun_grenade"
 },
 "512147393": {
@@ -3014,7 +3074,7 @@
 },
 "2161995568": {
 "type": "PrimaryWeapon",
-"name": "Knight",
+"name": "MP-98 Knight",
 "entity": "smg_defender"
 },
 "1942567317": {
@@ -3024,12 +3084,12 @@
 },
 "3757606668": {
 "type": "PrimaryWeapon",
-"name": "Amendment",
+"name": "R-2 Amendment",
 "entity": "battle_rifle_ceremonial"
 },
 "4050324431": {
 "type": "PrimaryWeapon",
-"name": "Hot-shot Marksman Rifle",
+"name": "R/40-K Hot-shot Marksman Rifle",
 "entity": "marksman_rifle_shark"
 },
 "16338515": {
@@ -3044,7 +3104,7 @@
 },
 "4101644410": {
 "type": "PrimaryWeapon",
-"name": "Sai",
+"name": "LAS-12 Sai",
 "entity": "laser_smg_blaster"
 },
 "432912135": {
@@ -3054,7 +3114,7 @@
 },
 "2207713849": {
 "type": "SupportWeapon",
-"name": "Anti-Materiel Rifle",
+"name": "APW-1 Anti-Materiel Rifle",
 "entity": "sniper_rifle"
 },
 "838155692": {
@@ -3069,7 +3129,7 @@
 },
 "3271863995": {
 "type": "SidearmWeapon",
-"name": "Bolt Pistol",
+"name": "P/40-K Bolt Pistol",
 "entity": "pistol_shark"
 },
 "2121387072": {
@@ -3084,7 +3144,7 @@
 },
 "207998803": {
 "type": "SidearmWeapon",
-"name": "Warrant",
+"name": "P-92 Warrant",
 "entity": "smart_pistol"
 },
 "1902682578": {
@@ -3104,12 +3164,12 @@
 },
 "3748434442": {
 "type": "SupportWeapon",
-"name": "C4 Pack",
+"name": "B/MD C4 Pack",
 "entity": "c4_charge"
 },
 "3997705262": {
 "type": "SidearmWeapon",
-"name": "Breacher",
+"name": "P-34 Breacher",
 "entity": "hornet_pistol"
 },
 "1160920394": {
@@ -3119,12 +3179,12 @@
 },
 "3883022479": {
 "type": "Backpack",
-"name": "Hot Dog",
+"name": "AX/FLAM-75 Hot Dog",
 "entity": "drone_flamethrower_backpack"
 },
 "3572024208": {
 "type": "SupportWeapon",
-"name": "Defoliation Tool",
+"name": "CQC-9 Defoliation Tool",
 "entity": "chainsaw_greatsword"
 },
 "2432087455": {
@@ -3134,7 +3194,7 @@
 },
 "3343676429": {
 "type": "SupportWeapon",
-"name": "Grenade Launcher",
+"name": "GL-21 Grenade Launcher",
 "entity": "grenade_launcher"
 },
 "3814689025": {
@@ -3144,17 +3204,17 @@
 },
 "3413606544": {
 "type": "SupportWeapon",
-"name": "Expendable Anti-Tank",
+"name": "EAT-17 Expendable Anti-Tank",
 "entity": "lat_oneshot"
 },
 "1432571981": {
 "type": "SupportWeapon",
-"name": "Cremator",
+"name": "FLAM-40 Flamethrower",
 "entity": "frv_flamethrower"
 },
 "1789694805": {
 "type": "ThrowableWeapon",
-"name": "Seeker",
+"name": "G-50 Seeker",
 "entity": "self_destruct_drone"
 },
 "790588279": {
@@ -3169,17 +3229,17 @@
 },
 "2649062090": {
 "type": "Backpack",
-"name": "Jump Pack",
+"name": "LIFT-850 Jump Pack",
 "entity": "jumppack_backpack"
 },
 "1246313930": {
 "type": "PrimaryWeapon",
-"name": "SMG",
+"name": "M7S SMG",
 "entity": "smg_nacho"
 },
 "1179533432": {
 "type": "PrimaryWeapon",
-"name": "SMG",
+"name": "StA-11 SMG",
 "entity": "smg_helghast"
 },
 "2501707184": {
@@ -3189,12 +3249,12 @@
 },
 "3800614722": {
 "type": "PrimaryWeapon",
-"name": "Sightliner",
+"name": "R-40 Sightliner",
 "entity": "sniper_rifle_simo"
 },
 "1925755439": {
 "type": "Backpack",
-"name": "Supply Pack",
+"name": "B-1 Supply Pack",
 "entity": "ammo_backpack"
 },
 "3955657629": {
@@ -3209,7 +3269,7 @@
 },
 "397581595": {
 "type": "SupportWeapon",
-"name": "C4 Pack",
+"name": "B/MD C4 Pack",
 "entity": "c4_charge_detonator"
 },
 "2797735596": {
@@ -3229,12 +3289,12 @@
 },
 "819954976": {
 "type": "SupportWeapon",
-"name": "One True Flag",
+"name": "CQC-1 One True Flag",
 "entity": "melee_flag"
 },
 "336693041": {
 "type": "SupportWeapon",
-"name": "Speargun",
+"name": "S-11 Speargun",
 "entity": "harpoon_gun"
 },
 "3748749890": {
@@ -3244,12 +3304,12 @@
 },
 "2625074523": {
 "type": "SupportWeapon",
-"name": "Quasar Cannon",
+"name": "LAS-99 Quasar Cannon",
 "entity": "laser_pulse_cannon"
 },
 "2104346664": {
 "type": "PrimaryWeapon",
-"name": "Deadeye",
+"name": "R-6 Deadeye",
 "entity": "lever_action_rifle_01"
 },
 "1255689962": {
@@ -3269,7 +3329,7 @@
 },
 "1752129915": {
 "type": "ThrowableWeapon",
-"name": "Lure Mine",
+"name": "TM-1 Lure Mine",
 "entity": "luring_mine"
 },
 "780093772": {
@@ -3284,17 +3344,17 @@
 },
 "458198946": {
 "type": "SupportWeapon",
-"name": "Machine Gun",
+"name": "MG-43 Machine Gun",
 "entity": "machinegun"
 },
 "2822568285": {
 "type": "SupportWeapon",
-"name": "Laser Cannon",
+"name": "LAS-98 Laser Cannon",
 "entity": "laser_cannon"
 },
 "131945085": {
 "type": "ThrowableWeapon",
-"name": "Smokescreen",
+"name": "G-89 Smokescreen",
 "entity": "impact_smoke_grenade"
 },
 "925809350": {
@@ -3314,17 +3374,17 @@
 },
 "3082503125": {
 "type": "SupportWeapon",
-"name": "Apex",
+"name": "AMW-20 Apex",
 "entity": "sniper_rifle_duo"
 },
 "3417185725": {
 "type": "PrimaryWeapon",
-"name": "Double Freedom",
+"name": "DBS-2 Double Freedom",
 "entity": "shotgun_double_freedom"
 },
 "400301984": {
 "type": "PrimaryWeapon",
-"name": "Coyote",
+"name": "AR-2 Coyote",
 "entity": "assault_rifle_large_calibre_01"
 },
 "1358331037": {
@@ -3334,7 +3394,7 @@
 },
 "1813634375": {
 "type": "SupportWeapon",
-"name": "Expendable Napalm",
+"name": "EAT-700 Expendable Napalm",
 "entity": "expendable_napalm_launcher"
 },
 "2852344585": {
@@ -3344,17 +3404,17 @@
 },
 "2051054112": {
 "type": "SupportWeapon",
-"name": "Cremator",
+"name": "B/FLAM-80 Cremator",
 "entity": "heavy_flamethrower"
 },
 "3288352984": {
 "type": "SupportWeapon",
-"name": "Bullet Storm",
+"name": "MGX-42 Bullet Storm",
 "entity": "expendable_machinegun"
 },
 "1312773632": {
 "type": "SidearmWeapon",
-"name": "Veto",
+"name": "P-69 Veto",
 "entity": "pistol_broomhandle"
 },
 "942049262": {
@@ -3369,7 +3429,7 @@
 },
 "1612683909": {
 "type": "ThrowableWeapon",
-"name": "Pyrotech",
+"name": "G-142 Pyrotech",
 "entity": "zipper_grenade"
 },
 "385461545": {
@@ -3379,47 +3439,47 @@
 },
 "2643754746": {
 "type": "PrimaryWeapon",
-"name": "Suppressor",
+"name": "AR-59 Suppressor",
 "entity": "assault_rifle_whisper"
 },
 "2934950455": {
 "type": "SupportWeapon",
-"name": "Leveller",
+"name": "EAT-411 Leveller",
 "entity": "expendable_massive_rocket_launcher"
 },
 "3466282658": {
 "type": "ThrowableWeapon",
-"name": "Shield",
+"name": "G/SH-39 Shield",
 "entity": "energy_shield_grenade"
 },
 "1298599997": {
 "type": "SupportWeapon",
-"name": "Recoilless Rifle",
+"name": "GR-8 Recoilless Rifle",
 "entity": "recoilless_rifle"
 },
 "1030888251": {
 "type": "ThrowableWeapon",
-"name": "Arc",
+"name": "G-31 Arc",
 "entity": "arc_grenade"
 },
 "1102600214": {
 "type": "SidearmWeapon",
-"name": "Re-educator",
+"name": "P-35 Re-educator",
 "entity": "caustic_dart_gun"
 },
 "469340936": {
 "type": "PrimaryWeapon",
-"name": "Variable",
+"name": "VG-70 Variable",
 "entity": "volley_gun"
 },
 "3428996225": {
 "type": "PrimaryWeapon",
-"name": "One-Two",
+"name": "AR/GL-21 One-Two",
 "entity": "assault_rifle_grenadier"
 },
 "3414013062": {
 "type": "PrimaryWeapon",
-"name": "Shotgun",
+"name": "M90A Shotgun",
 "entity": "shotgun_nacho"
 },
 "3191303848": {
@@ -3429,7 +3489,7 @@
 },
 "3286567865": {
 "type": "SidearmWeapon",
-"name": "Mist",
+"name": "P-44 Mist",
 "entity": "machine_pistol_bull"
 },
 "1076293717": {
@@ -3456,162 +3516,211 @@
 "type": "SidearmWeapon",
 "name": "MACHETE",
 "entity": "machete"
+},
+"2750498425": {
+"type": "PrimaryWeapon",
+"name": "CE-96 Lasgun",
+"entity": "0xf094af5abfe12731"
+},
+"1700410233": {
+"type": "SidearmWeapon",
+"name": "CQC-63 Crysknife",
+"entity": "0xc78fb856c54df9e3"
+},
+"1892237916": {
+"type": "ThrowableWeapon",
+"name": "BE-3 Hive",
+"entity": "0xe979a7ada13b26fd"
+},
+"979393816": {
+"type": "Backpack",
+"name": "AX/AR-23 Guard Dog",
+"entity": "0xdfc8b9519169b67a"
+},
+"2266133478": {
+"type": "Backpack",
+"name": "AX/AR-23 Guard Dog",
+"entity": "0xe88a5aa58abb9d81"
+},
+"2208437014": {
+"type": "Backpack",
+"name": "SH-20 Ballistic Shield Backpack",
+"entity": "0x5f9aeac72b738298"
+},
+"2028290106": {
+"type": "PermanentGear",
+"name": "BOM-30 DETONATOR",
+"entity": "0x9d8eeab389e8dff4"
 }
 },
 "stratagems": {
-"1907808218": "BACKPACK. SUPPLY BACKPACK",
-"3353508219": "BACKPACK. BALLISTIC SHIELD BACKPACK",
-"272480476": "BACKPACK. DIRECTIONAL ENERGY SHIELD",
-"3843705076": "BACKPACK.  GENERATOR PACK",
-"1753436707": "BACKPACK. JUMPPACK BACKPACK",
+"1907808218": "Supply Pack",
+"3353508219": "Ballistic Shield Backpack",
+"272480476": "Directional Shield",
+"3843705076": "Shield Generator Pack",
+"1753436707": "Jump Pack",
 "73468749": "BACKPACK. HOVERPACK BACKPACK",
-"485866824": "BACKPACK. GUARD DOG (Drone)",
-"951988742": "BACKPACK. Laser Rifle (Drone)",
-"5185868": "BACKPACK. GUARD DOG GAS PROJECTOR (Drone)",
-"1125307795": "BACKPACK. GUARD DOG FLAMETHROWER (Drone)",
-"45875024": "BACKPACK. HELLBOMB",
-"2185045091": "BACKPACK. DISPLACEMENT BACKPACK",
-"1692135420": "BACKPACK. GUARD DOG (Drone) Stun",
-"867876502": "CONSUMABLES. RESUPPLY",
-"2229216190": "CONSUMABLES. HEALTH PACK RACK",
-"2808191861": "EAGLE. AIR SUPPORT",
-"4119049995": "EAGLE. 500KG BOMB",
-"1979913877": "EAGLE. 110mm ROCKET PODS",
-"1238358532": "EAGLE. AIRSTRIKE",
-"2040137691": "EAGLE. NAPALM AIRSTRIKE",
-"3656370131": "EAGLE. CLUSTERBOMBS",
-"1685231450": "EAGLE. AIRSTRIKE SMOKE",
-"4196275240": "EAGLE. Gas AIRSTRIKE",
-"3837064536": "EAGLE. REARM",
+"485866824": "Guard Dog",
+"951988742": "Rover",
+"5185868": "Dog Breath",
+"1125307795": "Hot Dog",
+"45875024": "Portable Hellbomb",
+"2185045091": "Warp Pack",
+"1692135420": "K-9",
+"867876502": "Resupply",
+"2229216190": "Medical Supplies",
+"2808191861": "Eagle Strafing Run",
+"4119049995": "Eagle 500kg Bomb",
+"1979913877": "Eagle 110mm Rocket Pods",
+"1238358532": "Eagle Airstrike",
+"2040137691": "Eagle Napalm Airstrike",
+"3656370131": "Eagle Cluster Bomb",
+"1685231450": "Eagle Smoke Strike",
+"4196275240": "Eagle Gas Airstrike",
+"3837064536": "Eagle Rearm",
 "929878807": "EAGLE. (NOT USED) ADDITIONAL STRAFING RUNS",
-"3001049275": "EAGLE. (NOT USED) AIR-TO-AIR MISSLES",
-"2480128092": "EMPLACEMENTS. DEFENSE WALL GRENADE LAUNCHER",
-"2281932031": "EMPLACEMENTS. SHIELD GENERATOR RELAY",
-"2919842659": "EMPLACEMENTS. HEAVY MACHINEGUN EMPLACEMENT",
-"12688472": "EMPLACEMENTS. ANTI-PERSONNEL MINE DEPLOYER",
-"2742141597": "EMPLACEMENTS. INCENDIARY MINE DEPLOYER",
-"2239174926": "EMPLACEMENTS. ANTI-TANK MINE DEPLOYER",
-"644090457": "EMPLACEMENTS. GAS MINE DEPLOYER",
-"2402590523": "EMPLACEMENTS. TESLA TOWER",
-"762584056": "EMPLACEMENTS. ANTI TANK EMPLACEMENT",
-"71548051": "EAGLE FLY BY",
-"4267557474": "ORBITAL CONFETTI",
+"3001049275": "Eagle Air-to-Air Missiles",
+"2480128092": "Grenadier Battlement",
+"2281932031": "Shield Generator Relay",
+"2919842659": "HMG Emplacement",
+"12688472": "Anti-Personnel Minefield",
+"2742141597": "Incendiary Mines",
+"2239174926": "Anti-tank Mines",
+"644090457": "Gas Mines",
+"2402590523": "Tesla Tower",
+"762584056": "Anti-Tank Emplacement",
+"71548051": "Eagle Fly By",
+"4267557474": "Orbital Confetti",
 "2186648412": "MISSIONS. SHOULDER MOUNTED CAMERA",
-"3928947721": "MISSIONS. Cyborg Carry Data",
-"2319566343": "MISSIONS. Carry Data",
-"716273285": "MISSIONS. DRILLING CHARGE",
-"115737856": "MISSIONS. EXTRACTION",
-"3989310204": "MISSIONS. HELLBOMB",
-"1503060624": "MISSIONS. BUG PLUG",
+"3928947721": "SSSD Delivery",
+"2319566343": "SSSD Delivery",
+"716273285": "Drilling Charge",
+"115737856": "Extraction Beacon",
+"3989310204": "Hellbomb",
+"1503060624": "HIVE BREAKER DRILL",
 "1606251952": "MISSIONS. CARGO CONTAINER",
 "2670122272": "MISSIONS. CARGO CONTAINER",
 "705279885": "MISSIONS. MOBILE COMMS RELAY",
-"1824787072": "MISSIONS. SPIRE STERILIZER",
-"3722314010": "MISSIONS. RAISE FLAG",
-"599201298": "MISSIONS. RAISE FLAG NO CLEAR AREA",
-"2720892179": "MISSIONS. BUG THUMPER",
-"685210453": "MISSIONS. PROSPECTING DRILL",
-"650447969": "MISSIONS. SEISMIC PROBE",
-"1005987791": "MISSIONS. Scrambler",
-"871315230": "MISSIONS. EXTRACTION BEACON",
+"1824787072": "Spire Sterilizer",
+"3722314010": "Super Earth Flag",
+"599201298": "Super Earth Flag",
+"2720892179": "Thumper",
+"685210453": "Prospecting Drill",
+"650447969": "Seismic Probe",
+"1005987791": "Scrambler",
+"871315230": "Extraction",
 "509712523": "MISSIONS. IMMEDIATE EXTRACTION BEACON",
-"716088572": "MISSIONS. EMERGENCY EXTRACTION BEACON",
-"2266266587": "MISSIONS. REINFORCEMENT BEACON",
-"1695682779": "MISSIONS. ORBITAL ILLUMINATION FLARE",
-"3193487269": "MISSIONS. SOS Beacon",
-"3300666223": "MISSIONS. Upload Discovery",
+"716088572": "Extraction",
+"2266266587": "Reinforce",
+"1695682779": "Orbital Illumination Flare",
+"3193487269": "SOS Beacon",
+"3300666223": "Upload Data",
 "2663642538": "MISSIONS CLAN STATION. Nuke",
-"905054095": "MISSIONS CLAN STATION. Carpet Bombing Run",
+"905054095": "Carpet Bomb",
 "1232978203": "MISSIONS. REMOTE EXPLOSIVES",
-"3868299561": "MISSIONS. JAMMED PINATA",
-"2985177386": "MISSIONS. SEAF GUN",
-"1042447730": "MISSIONS. DARK FLUID BACKPACK",
+"3868299561": "Jammed Piñata",
+"2985177386": "SEAF Artillery",
+"1042447730": "DARK FLUID VESSEL",
 "1426041086": "MISSIONS. TCS 03 THUMPER",
-"681028671": "MISSIONS. DATA JACK",
-"1053576110": "BACKPACK. HELLBOMB",
+"681028671": "Data Jack",
+"1053576110": "Portable Hellbomb",
 "65564476": "MISSIONS. OIL RIG EXTRACT",
 "4177070437": "MISSIONS. CALL IN DESTROYER",
 "913592461": "MISSIONS. POISON DRILL",
-"3523620028": "ORBITAL. PRECISION STRIKE",
-"3193297673": "ORBITAL. GAS STRIKE",
-"1560416221": "ORBITAL. AIRBURST STRIKE",
-"2084654169": "ORBITAL. GATLING BARRAGE",
-"1063322614": "ORBITAL. 120MM HE STRIKE",
-"2902516083": "ORBITAL. NAPALM BARRAGE",
-"3108516875": "ORBITAL. 380MM HE BARRAGE",
-"3279813377": "ORBITAL. WALKING BARRAGE",
-"3796132384": "ORBITAL. WALKING BARRAGE SMOKE",
-"3713568312": "ORBITAL. SMOKE STRIKE",
-"1280711447": "ORBITAL. STATIC FIELD CONDUTORS",
-"970450596": "ORBITAL. LASER",
-"2744472229": "ORBITAL. RAILCANNON",
-"1295431756": "PRESIDENT REWARDS. AMMO CACHE",
-"255298804": "PRESIDENT REWARDS. HEALTH PACK RACK",
-"2587901119": "PRESIDENT REWARDS. COMBAT WALKER",
+"3523620028": "Orbital Precision Strike",
+"3193297673": "Orbital Gas Strike",
+"1560416221": "Orbital Airburst Strike",
+"2084654169": "Orbital Gatling Barrage",
+"1063322614": "Orbital 120mm HE Barrage",
+"2902516083": "Orbital Napalm Barrage",
+"3108516875": "Orbital 380mm HE Barrage",
+"3279813377": "Orbital Walking Barrage",
+"3796132384": "Orbital Walking Barrage Smoke",
+"3713568312": "Orbital Smoke Strike",
+"1280711447": "Orbital EMS Strike",
+"970450596": "Orbital Laser",
+"2744472229": "Orbital Railcannon Strike",
+"1295431756": "Resupply",
+"255298804": "Medical Supplies",
+"2587901119": "Patriot Exosuit",
 "1091253198": "PRESIDENT REWARDS. MEDIC BACKPACK",
-"3316399568": "PRESIDENT REWARDS. JUMPPACK BACKPACK",
-"3275255096": "PRESIDENT REWARDS. ROCKET SENTRY",
-"1567517764": "PRESIDENT REWARDS. MACHINEGUN",
-"875551083": "TEAM WEAPONS. AUTOMATIC CANNON",
-"3343676429": "TEAM WEAPONS. GRENADE LAUNCHER",
-"153819019": "TEAM WEAPONS. GRENADE LAUNCHER TACTICAL",
-"512147393": "TEAM WEAPONS. BELT FED GRENADE LAUNCHER",
-"3078242205": "TEAM WEAPONS. RAILGUN ",
-"336693041": "TEAM WEAPONS. HARPOON GUN ",
-"1298599997": "TEAM WEAPONS. RECOILLESS RIFLE",
-"2822568285": "TEAM WEAPONS. LASER CANNON",
-"2625074523": "TEAM WEAPONS. LASER PULSE CANNON",
-"2207713849": "TEAM WEAPONS. SNIPER",
-"3413606544": "TEAM WEAPONS. EXPENDABLE ANTI-TANK",
-"3753216434": "TEAM WEAPONS. EXPENDABLE ANTI-TANK (Booster)",
-"1813634375": "TEAM WEAPONS. EXPENDABLE NAPALM LAUNCHER",
-"2934950455": "TEAM WEAPONS. EXPENDABLE MASSIVE ROCKET LAUNCHER",
-"2232989803": "TEAM WEAPONS. COMMANDO",
-"1432571981": "TEAM WEAPONS. FLAMETHROWER",
-"533318241": "TEAM WEAPONS. HEAVY MACHINEGUN",
-"458198946": "TEAM WEAPONS. MACHINEGUN",
-"14345846": "TEAM WEAPONS. LIGHT MACHINE GUN",
-"3288352984": "TEAM WEAPONS. EXPENDABLE MACHINEGUN",
-"2007887745": "TEAM WEAPONS. AIR BURST ROCKET LAUNCHER",
-"3748434442": "TEAM WEAPONS. C4",
-"1337271929": "TEAM WEAPONS. MINI MISSILE SILO",
-"3923676543": "TEAM WEAPONS. SPEAR",
-"890972990": "TEAM WEAPONS. WASP",
-"992079466": "TEAM WEAPONS. ARC THROWER ",
-"4152191751": "TEAM WEAPONS. CHEM GUN",
-"2265180087": "TEAM WEAPONS. MELEE FLAG",
-"3572024208": "TEAM WEAPONS. CHAINSAW GREATSWORD",
-"3330450692": "TEAM WEAPONS. SLEDGE HAMMER",
-"4261593827": "TEAM WEAPONS. PLASMA BLASTER",
-"3455841218": "TEAM WEAPONS. MINIGUN",
-"2271469939": "TEAM WEAPONS. HEAVY FLAMETHROWER",
-"774795224": "TEAM WEAPONS. SHARK ENERGY WEAPON",
-"3082503125": "TEAM WEAPONS. SNIPER RIFLE DUO (APEX)",
-"4146034362": "TEAM WEAPONS. LASER RIFLE ION",
-"4239785897": "SENTRYS. MACHINEGUN",
-"623391597": "SENTRYS. GATLING",
-"1582497738": "SENTRYS. MORTAR",
-"3085503322": "SENTRYS. MORTAR STATICFIELD",
-"3183339606": "SENTRYS. MORTAR GAS",
-"717707279": "SENTRYS. ROCKET",
-"854563507": "SENTRYS. AUTOCANNON",
-"474724029": "SENTRYS. FLAMETHROWER",
-"960389145": "SENTRIES. LASER CANNON SENTRY",
-"863373678": "TUTORIAL REINFORCEMENT BEACON",
-"2230051894": "[TUTORIAL] EXTRACTION",
-"3935317067": "VEHICLES. FAST RECON VEHICLE (FRV)",
-"2636699686": "VEHICLES. FAST RECON VEHICLE (Resupply Auto Turret)",
-"2846457047": "VEHICLES. FAST RECON VEHICLE (Ramming Flamethrower)",
-"295629711": "VEHICLES. COMBAT WALKER",
-"1290499887": "VEHICLES. COMBAT WALKER OBSIDIAN",
-"3086305673": "VEHICLES. COMBAT WALKER LUMBERER",
-"563851843": "VEHICLES. COMBAT WALKER BREACHER",
+"3316399568": "Jump Pack",
+"3275255096": "Rocket Sentry",
+"1567517764": "Machine Gun",
+"875551083": "Autocannon",
+"3343676429": "Grenade Launcher",
+"153819019": "De-Escalator",
+"512147393": "Belt-Fed Grenade Launcher",
+"3078242205": "Railgun",
+"336693041": "Speargun",
+"1298599997": "Recoilless Rifle",
+"2822568285": "Laser Cannon",
+"2625074523": "Quasar Cannon",
+"2207713849": "Anti-Materiel Rifle",
+"3413606544": "Expendable Anti-Tank",
+"3753216434": "Expendable Anti-Tank",
+"1813634375": "Expendable Napalm",
+"2934950455": "Leveller",
+"2232989803": "Commando",
+"1432571981": "Flamethrower",
+"533318241": "Heavy Machine Gun",
+"458198946": "Machine Gun",
+"14345846": "Stalwart",
+"3288352984": "Bullet Storm",
+"2007887745": "Airburst Rocket Launcher",
+"3748434442": "C4 Pack",
+"1337271929": "Solo Silo",
+"3923676543": "Spear",
+"890972990": "W.A.S.P. Launcher",
+"992079466": "Arc Thrower",
+"4152191751": "Sterilizer",
+"2265180087": "One True Flag",
+"3572024208": "Defoliation Tool",
+"3330450692": "Breaching Hammer",
+"4261593827": "Epoch",
+"3455841218": "Maxigun",
+"2271469939": "Cremator",
+"774795224": "Meltagun",
+"3082503125": "Apex",
+"4146034362": "Nova",
+"4239785897": "Machine Gun Sentry",
+"623391597": "Gatling Sentry",
+"1582497738": "Mortar Sentry",
+"3085503322": "EMS Mortar Sentry",
+"3183339606": "Gas Mortar Sentry",
+"717707279": "Rocket Sentry",
+"854563507": "Autocannon Sentry",
+"474724029": "Flame Sentry",
+"960389145": "Laser Sentry",
+"863373678": "Reinforce",
+"2230051894": "Extraction Beacon",
+"3935317067": "GUNNER FRV",
+"2636699686": "Supply FRV",
+"2846457047": "Incinerator FRV",
+"295629711": "Patriot Exosuit",
+"1290499887": "Emancipator Exosuit",
+"3086305673": "Lumberer Exosuit",
+"563851843": "Breakthrough Exosuit",
 "1449420233": "SEAF Squad",
-"2002187052": "VEHICLES. BASTION(tank)",
-"460870572": "VEHICLES. STORM(tank)",
+"2002187052": "Bastion Mk XVI",
+"460870572": "Maelstrom",
 "101457192": "TANK. TANK RELOAD HE",
 "3702563421": "TANK. TANK RELOAD AT",
-"4264661046": "TANK. TANK RELOAD CANISTER"
+"4264661046": "TANK. TANK RELOAD CANISTER",
+"363224733": "BOMBER. CARPET (500)",
+"3281702796": "BOMBER. CARPET (GAS)",
+"1790243961": "BOMBER. CARPET (SMOKE)",
+"4092289539": "Buzzard 200kg Bombing Run",
+"4057060964": "Buzzard Heavy Strafing Run",
+"2428534546": "Buzzard Mini-Nuke Strike",
+"843717858": "Buzzard Napalm Barrage",
+"1595311067": "Buzzard Pursuit Missile Strike",
+"2218957487": "Buzzard Rearm",
+"2028427002": "CARRYABLE BOMB STING",
+"1119259337": "TEAM WEAPONS. PIERCER RIFLE STING",
+"4007058507": "GUNNER FRV",
+"2715641240": "Incinerator FRV",
+"344455342": "Supply FRV"
 },
 "misc": {
 "booster": {
@@ -3634,15 +3743,21 @@
 "1151328602": "Stun Pods",
 "1602836857": "Concealed Insertion",
 "3545987157": "Integrated Extinguishers",
-"796779894": "Sample Extricator"
+"796779894": "Sample Extricator",
+"2262930209": "Stratagem Priority *",
+"3126789594": "Backup Crew *",
+"1175500164": "Lightweight Grenades *"
 },
 "body": {
 "3684240906": "Lean",
 "826373086": "Brawny"
 },
 "voice": {
-"165957804": "voice pack 3",
-"4010084743": "voice pack 1"
+"165957804": "Voice 3 (female)",
+"4010084743": "Voice 2 (male)",
+"2210380156": "Voice 1 (female)",
+"2128091030": "Voice 4 (male)",
+"1079594447": "Voice 5 ? (no menu place, maybe unreleased)"
 },
 "pose": {
 "3269065783": "Random",
@@ -3677,7 +3792,24 @@
 "4184451498": "Mime Instrumentation",
 "1150857575": "Ew",
 "3835891472": "Natural Gas Extraction",
-"4693889": "At Ease"
+"4693889": "At Ease",
+"3797678333": "Casual Salute",
+"2947925671": "This Is Democracy",
+"1455517800": "Raise Weapon",
+"299597462": "Draw!",
+"2521504751": "Tip Hat",
+"2124284534": "Lockstep",
+"3844236979": "Signal: Hold *",
+"4228242356": "Signal: Regroup *",
+"2543299044": "Protect Eardrums",
+"2234906439": "Enthusiastic Mirth",
+"4122507581": "Raider's Cheer",
+"3922925518": "Diplomatic Handshake",
+"3082865393": "Signal: Quiet *",
+"1498536478": "Push Ups *",
+"3818154189": "Taunt *",
+"1188162047": "Thumbs Up *",
+"3813715175": "Sniper *"
 },
 "card": {
 "1680566598": "Cover of Darkness",
@@ -3711,7 +3843,49 @@
 "155105392": "Standard of Safe Distance",
 "3460374366": "Patient Zero's Remembrance",
 "601062191": "Pride of the Whistleblower",
-"151318266": "Proof of Faultless Virtue"
+"151318266": "Proof of Faultless Virtue",
+"1541157352": "Default card *",
+"2519447876": "Base card 1 *",
+"3174242208": "Launch card 1 *",
+"1584662914": "Launch card 2 *",
+"2233438327": "Launch card 3 *",
+"3142774227": "Launch card 4 *",
+"369413869": "Launch card 5 *",
+"225257489": "Launch card 9 *",
+"2943822210": "Surveillance card 1 *",
+"2116929049": "Surveillance card 2 *",
+"4144689194": "Super Warbond 10 card 1 *",
+"3269987972": "Warbond 10 card 1 *",
+"1575224205": "Warbond 10 card 2 *",
+"914584429": "Warbond Helghast card 1 *",
+"3211162293": "Warbond Helghast card 2 *",
+"1198876516": "Super Warbond 11 card 1 *",
+"3866848642": "Warbond 11 card 1 *",
+"464633211": "Warbond 11 card 2 *",
+"191718733": "Super Warbond 12 card 1 *",
+"915763348": "Warbond 12 card 1 *",
+"3617534856": "Warbond 12 card 2 *",
+"1643102290": "Super Warbond 13 card 1 *",
+"237346628": "Warbond 13 card 2 *",
+"1630752331": "Super Warbond 15 card 1 *",
+"194843198": "Warbond 15 card 1 *",
+"2043868029": "Warbond 15 card 2 *",
+"501796483": "Super Warbond 14 card 1 *",
+"1579562448": "Warbond 14 card 1 *",
+"1974035413": "Warbond 14 card 2 *",
+"449978032": "Warbond Nacho card 1 *",
+"446090859": "Warbond Nacho card 2 *",
+"1622948328": "Warbond 16 card 1 *",
+"4061008342": "Warbond 16 card 2 *",
+"3811623693": "Super Warbond 16 card 1 *",
+"1216836409": "Warbond Jungle card 1 *",
+"2380605312": "Warbond Jungle card 2 *",
+"2940317409": "Super Warbond Jungle card 1 *",
+"3718468069": "Warbond Spec Ops card 1 *",
+"192164723": "Warbond Spec Ops card 2 *",
+"2247138805": "Super Warbond Spec Ops card 1 *",
+"666689924": "Warbond Siege card 1 *",
+"3901310565": "Warbond Siege card 2 *"
 },
 "title": {
 "2500192754": "Assault Infantry",
@@ -3758,7 +3932,20 @@
 "2675103067": "Private ?",
 "3686957532": "Super Private ?",
 "926009925": "5-Star Super Private ?",
-"2471970991": "10-Star Super Private ?"
+"2471970991": "10-Star Super Private ?",
+"2068596849": "10-STAR SUPER PRIVATE",
+"928137782": "RANGER",
+"4129085568": "RANGER, EAGLE CLASS",
+"1113008379": "RANGER, BALD EAGLE CLASS",
+"2708952936": "DIVEMASTER",
+"2158812628": "FIRST DIVEMASTER",
+"856177168": "DIVEMASTER MAJOR",
+"3587077630": "COMMAND DIVEMASTER MAJOR",
+"3459484557": "MASTER DIVEMASTER",
+"801750565": "MASTER DIVEMASTER MAJOR OMEGA",
+"851523026": "MAX RANK",
+"1708145693": "MAX RANK INFINITY",
+"808992907": "MAX RANK INFINITY +1"
 }
 },
 "other": {

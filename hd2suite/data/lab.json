@@ -1,0 +1,853 @@
+{
+"note": "LAB data, 2026-12-21. vehicles: unit_customization_settings (game b26251122), one entry per collection_type = save slot; emotes: category 8 of the public item list (2026-11-13).",
+"vehicles": [
+{
+"collection_type": 0,
+"name": "Shuttle",
+"skins": [
+[
+3520082317,
+"Forest Camo"
+],
+[
+2905885918,
+"Fire Orange"
+],
+[
+2749513303,
+"Chemical Yellow"
+],
+[
+2484094371,
+"Truth Black"
+],
+[
+3426354313,
+"Urban Grey"
+],
+[
+21904416,
+"Se Tactical"
+],
+[
+1864729208,
+"Desert Beige"
+],
+[
+55392050,
+"Chief Green"
+],
+[
+168450957,
+"Jungle Camo"
+],
+[
+2842641514,
+"Helghan Grey"
+],
+[
+2039873957,
+"Siege Brown"
+],
+[
+2781925321,
+"Trench"
+],
+[
+707123086,
+"Mech White"
+],
+[
+4200285650,
+"Racing Black"
+],
+[
+3145502630,
+"Militarum Green"
+]
+],
+"category": "Hangar"
+},
+{
+"collection_type": 1,
+"name": "Hellpod",
+"skins": [
+[
+3119538034,
+"Forest Camo"
+],
+[
+1437749716,
+"Fire Orange"
+],
+[
+4210093306,
+"Chemical Yellow"
+],
+[
+2579792615,
+"Truth Black"
+],
+[
+2873020679,
+"Urban Grey"
+],
+[
+1483310042,
+"Se Tactical"
+],
+[
+1234470781,
+"Desert Beige"
+],
+[
+3763370343,
+"Chief Green"
+],
+[
+2141477009,
+"Jungle Camo"
+],
+[
+1938318671,
+"Helghan Grey"
+],
+[
+1301541123,
+"Siege Brown"
+],
+[
+3947634927,
+"Trench"
+],
+[
+2663540908,
+"Mech White"
+],
+[
+2538213135,
+"Racing Black"
+],
+[
+3158784854,
+"Militarum Green"
+]
+],
+"category": "DeliverySystem"
+},
+{
+"collection_type": 2,
+"name": "Hellpod (part)",
+"skins": [
+[
+3119538034,
+"Forest Camo"
+],
+[
+1437749716,
+"Fire Orange"
+],
+[
+4210093306,
+"Chemical Yellow"
+],
+[
+2579792615,
+"Truth Black"
+],
+[
+2873020679,
+"Urban Grey"
+],
+[
+1483310042,
+"Se Tactical"
+],
+[
+1234470781,
+"Desert Beige"
+],
+[
+3763370343,
+"Chief Green"
+],
+[
+2141477009,
+"Jungle Camo"
+],
+[
+1938318671,
+"Helghan Grey"
+],
+[
+1301541123,
+"Siege Brown"
+],
+[
+3947634927,
+"Trench"
+],
+[
+2663540908,
+"Mech White"
+],
+[
+2538213135,
+"Racing Black"
+],
+[
+3158784854,
+"Militarum Green"
+]
+],
+"category": "Count"
+},
+{
+"collection_type": 3,
+"name": "Patriot Exosuit",
+"skins": [
+[
+2895427340,
+"Forest Camo"
+],
+[
+4059250722,
+"Fire Orange"
+],
+[
+1239922292,
+"Chemical Yellow"
+],
+[
+3241211079,
+"Truth Black"
+],
+[
+432844617,
+"Urban Grey"
+],
+[
+4051600528,
+"Se Tactical"
+],
+[
+1537046139,
+"Desert Beige"
+],
+[
+1679249995,
+"Chief Green"
+],
+[
+35186173,
+"Jungle Camo"
+],
+[
+2819922064,
+"Helghan Grey"
+],
+[
+227867425,
+"Siege Brown"
+],
+[
+1158574519,
+"Trench"
+],
+[
+4071800010,
+"Mech White"
+],
+[
+2540993416,
+"Racing Black"
+],
+[
+4138796592,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 4,
+"name": "Emancipator Exosuit",
+"skins": [
+[
+2895427340,
+"Forest Camo"
+],
+[
+4059250722,
+"Fire Orange"
+],
+[
+1239922292,
+"Chemical Yellow"
+],
+[
+3241211079,
+"Truth Black"
+],
+[
+432844617,
+"Urban Grey"
+],
+[
+4051600528,
+"Se Tactical"
+],
+[
+1537046139,
+"Desert Beige"
+],
+[
+1679249995,
+"Chief Green"
+],
+[
+35186173,
+"Jungle Camo"
+],
+[
+2819922064,
+"Helghan Grey"
+],
+[
+227867425,
+"Siege Brown"
+],
+[
+1158574519,
+"Trench"
+],
+[
+4071800010,
+"Mech White"
+],
+[
+2540993416,
+"Racing Black"
+],
+[
+4138796592,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 5,
+"name": "Lumberer Exosuit",
+"skins": [
+[
+2895427340,
+"Forest Camo"
+],
+[
+4059250722,
+"Fire Orange"
+],
+[
+1239922292,
+"Chemical Yellow"
+],
+[
+3241211079,
+"Truth Black"
+],
+[
+432844617,
+"Urban Grey"
+],
+[
+4051600528,
+"Se Tactical"
+],
+[
+1537046139,
+"Desert Beige"
+],
+[
+1679249995,
+"Chief Green"
+],
+[
+35186173,
+"Jungle Camo"
+],
+[
+2819922064,
+"Helghan Grey"
+],
+[
+227867425,
+"Siege Brown"
+],
+[
+1158574519,
+"Trench"
+],
+[
+4071800010,
+"Mech White"
+],
+[
+2540993416,
+"Racing Black"
+],
+[
+4138796592,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 6,
+"name": "Breakthrough Exosuit",
+"skins": [
+[
+2895427340,
+"Forest Camo"
+],
+[
+4059250722,
+"Fire Orange"
+],
+[
+1239922292,
+"Chemical Yellow"
+],
+[
+3241211079,
+"Truth Black"
+],
+[
+432844617,
+"Urban Grey"
+],
+[
+4051600528,
+"Se Tactical"
+],
+[
+1537046139,
+"Desert Beige"
+],
+[
+1679249995,
+"Chief Green"
+],
+[
+35186173,
+"Jungle Camo"
+],
+[
+2819922064,
+"Helghan Grey"
+],
+[
+227867425,
+"Siege Brown"
+],
+[
+1158574519,
+"Trench"
+],
+[
+4071800010,
+"Mech White"
+],
+[
+2540993416,
+"Racing Black"
+],
+[
+4138796592,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 7,
+"name": "Gunner FRV",
+"skins": [
+[
+2866261876,
+"Forest Camo"
+],
+[
+1996764325,
+"Fire Orange"
+],
+[
+483770949,
+"Chemical Yellow"
+],
+[
+812509719,
+"Truth Black"
+],
+[
+4012861207,
+"Urban Grey"
+],
+[
+2052800412,
+"Se Tactical"
+],
+[
+74552627,
+"Desert Beige"
+],
+[
+1777371529,
+"Chief Green"
+],
+[
+3619392045,
+"Jungle Camo"
+],
+[
+3882190552,
+"Helghan Grey"
+],
+[
+3434670513,
+"Siege Brown"
+],
+[
+2763742769,
+"Trench"
+],
+[
+335149578,
+"Mech White"
+],
+[
+2785492623,
+"Racing Black"
+],
+[
+951692011,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 8,
+"name": "Incinerator FRV",
+"skins": [
+[
+2866261876,
+"Forest Camo"
+],
+[
+1996764325,
+"Fire Orange"
+],
+[
+483770949,
+"Chemical Yellow"
+],
+[
+812509719,
+"Truth Black"
+],
+[
+4012861207,
+"Urban Grey"
+],
+[
+2052800412,
+"Se Tactical"
+],
+[
+74552627,
+"Desert Beige"
+],
+[
+1777371529,
+"Chief Green"
+],
+[
+3619392045,
+"Jungle Camo"
+],
+[
+3882190552,
+"Helghan Grey"
+],
+[
+3434670513,
+"Siege Brown"
+],
+[
+2763742769,
+"Trench"
+],
+[
+335149578,
+"Mech White"
+],
+[
+2785492623,
+"Racing Black"
+],
+[
+951692011,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 9,
+"name": "Supply FRV",
+"skins": [
+[
+2866261876,
+"Forest Camo"
+],
+[
+1996764325,
+"Fire Orange"
+],
+[
+483770949,
+"Chemical Yellow"
+],
+[
+812509719,
+"Truth Black"
+],
+[
+4012861207,
+"Urban Grey"
+],
+[
+2052800412,
+"Se Tactical"
+],
+[
+74552627,
+"Desert Beige"
+],
+[
+1777371529,
+"Chief Green"
+],
+[
+3619392045,
+"Jungle Camo"
+],
+[
+3882190552,
+"Helghan Grey"
+],
+[
+3434670513,
+"Siege Brown"
+],
+[
+2763742769,
+"Trench"
+],
+[
+335149578,
+"Mech White"
+],
+[
+2785492623,
+"Racing Black"
+],
+[
+951692011,
+"Militarum Green"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 10,
+"name": "Bastion",
+"skins": [
+[
+2866261876,
+"Forest Camo"
+],
+[
+1996764325,
+"Fire Orange"
+],
+[
+483770949,
+"Chemical Yellow"
+],
+[
+812509719,
+"Truth Black"
+],
+[
+4012861207,
+"Urban Grey"
+],
+[
+2052800412,
+"Se Tactical"
+],
+[
+74552627,
+"Desert Beige"
+],
+[
+3619392045,
+"Jungle Camo"
+],
+[
+3882190552,
+"Helghan Grey"
+],
+[
+3434670513,
+"Siege Brown"
+],
+[
+2763742769,
+"Trench"
+],
+[
+335149578,
+"Mech White"
+],
+[
+2785492623,
+"Racing Black"
+],
+[
+951692011,
+"Militarum Green"
+],
+[
+3148883374,
+"Sharp Camo Green"
+],
+[
+2090398310,
+"Helldiver Plus"
+],
+[
+680299061,
+"Future White"
+]
+],
+"category": "VehicleBay"
+},
+{
+"collection_type": 11,
+"name": "Maelstrom",
+"skins": [
+[
+2866261876,
+"Forest Camo"
+],
+[
+1996764325,
+"Fire Orange"
+],
+[
+483770949,
+"Chemical Yellow"
+],
+[
+812509719,
+"Truth Black"
+],
+[
+4012861207,
+"Urban Grey"
+],
+[
+2052800412,
+"Se Tactical"
+],
+[
+74552627,
+"Desert Beige"
+],
+[
+1777371529,
+"Chief Green"
+],
+[
+3619392045,
+"Jungle Camo"
+],
+[
+3882190552,
+"Helghan Grey"
+],
+[
+3434670513,
+"Siege Brown"
+],
+[
+2763742769,
+"Trench"
+],
+[
+335149578,
+"Mech White"
+],
+[
+2785492623,
+"Racing Black"
+],
+[
+951692011,
+"Militarum Green"
+],
+[
+3148883374,
+"Sharp Camo Green"
+],
+[
+2090398310,
+"Helldiver Plus"
+],
+[
+680299061,
+"Future White"
+]
+],
+"category": "VehicleBay"
+}
+],
+"emotes": [
+4693889,
+68245049,
+198334139,
+299597462,
+836157113,
+1200031688,
+1455517800,
+1508758952,
+1609244204,
+2124284534,
+2234906439,
+2521504751,
+2543299044,
+2665206765,
+2947925671,
+3797678333,
+3835891472,
+3844236979,
+3922925518,
+4002419096,
+4122507581,
+4228242356
+]
+}

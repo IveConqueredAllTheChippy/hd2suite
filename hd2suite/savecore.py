@@ -29,6 +29,14 @@ SLOTS = [
 ]
 KIT_SLOTS = ('helmet', 'armor', 'cape')
 
+# Body version 0x107 (Nov 2026 to at least Dec 2026), mapped 2026-12-16 (savemap.py --format writes the map).
+# The body is one packed fixed-size struct; every list is a fixed-capacity array, zero after its last entry.
+SEEN_LISTS_107 = (('cosmetics', 'Cosmetics', 2933, 512), ('weapons', 'Weapons', 4981, 512),
+                  ('stratagems', 'Stratagems', 7029, 128), ('emotes', 'Emotes and boosters', 7541, 128))
+LAB_107 = dict(wheel=(571262, 9), vehicles=(563005, 12))   # (offset, number of u32 slots)
+BODY_107 = 572092
+WAR_START = 1706040313      # galactic war 801 start, 2024-01-23 20:05:13 UTC: the epoch of the save's war clock
+
 
 def read_bytes(path):
     with open(path, 'rb') as f: return f.read()
@@ -132,6 +140,12 @@ class Save:
                             strat4=w0 + 36, body=off - 4, helmet=off, cape=off + 4, armor=off + 8, booster=off + 12,
                             voice=off + 16, pose=off + 20, card=off + 24, title=off + 32)
         self.original = self.values(); self.kit_offset = off
+        self.mapped = self.version == 0x107 and len(self.body) == BODY_107      # the 2026-12-16 map applies
+        self.lab_offsets = {}
+        if self.mapped:
+            for name, (o, n) in LAB_107.items():
+                for k in range(n): self.lab_offsets['%s%d' % (name, k)] = o + 4 * k
+        self.lab_original = {k: struct.unpack_from('<I', self.body, o)[0] for k, o in self.lab_offsets.items()}
         self.seen = self._seen()
 
     def _find_kits(self):
@@ -145,11 +159,16 @@ class Save:
         raise ValueError('could not find the helmet / cape / armor slots in this save (format 0x%x)' % self.version)
 
     def _seen(self):
-        """ids that appear in the save's own item lists (items this profile has equipped / acknowledged before), plus
-        what is equipped right now. NOT an ownership list: ownership is decided by the server. A blank profile has none."""
+        """ids in the save's own "seen in the menus" lists (what clears the NEW badge), plus what is equipped right now.
+        NOT an ownership list: ownership is decided by the server. A blank profile has none."""
         it = self.items; known = set(it['kits']) | set(it['weapons']) | set(it['stratagems']) | set(it['other'])
         for m in list(it['misc'].values()) + list(it['types'].values()): known |= set(m)
         out = set(); b = self.body
+        if self.mapped:     # the game's own "seen in the menus" lists (since 0.4: read exactly, no longer a scan)
+            if not any(struct.unpack_from('<512I', b, 2933)): return set()      # a fresh profile: no history
+            for _, _, o, n in SEEN_LISTS_107: out |= {v for v in struct.unpack_from('<%dI' % n, b, o) if v}
+            out |= {v for k, v in self.lab_original.items() if k.startswith('wheel') and v}
+            return out | {v for v in self.original.values() if v}
         for o in range(400 + (self.kit_offset - 400) % 4, len(b) - 4, 4):
             v = struct.unpack_from('<I', b, o)[0]
             if v and v in known: out.add(v)
@@ -161,14 +180,21 @@ class Save:
 
     def build(self, changes, kind=None):
         """-> bytes of a complete save with the given {slot: id} applied (does not modify self)."""
-        b = bytearray(self.body)
-        for k, v in changes.items(): struct.pack_into('<I', b, self.offsets[k], int(v) & 0xffffffff)
+        offs = {**self.offsets, **self.lab_offsets}; b = bytearray(self.body)
+        for k, v in changes.items():
+            if k not in offs: raise ValueError('no field "%s" in this save format (0x%x)' % (k, self.version))
+            struct.pack_into('<I', b, offs[k], int(v) & 0xffffffff)
         data = testament.build(bytes(b), self.raw, kind or self.kind)
         chk = testament.parse(data)
         if not (chk['crc_ok'] and chk['hash_ok']): raise ValueError('internal check failed: the new file is not valid')
-        got = {k: struct.unpack_from('<I', chk['body'], o)[0] for k, o in self.offsets.items()}
-        want = dict(self.original); want.update({k: int(v) for k, v in changes.items()})
+        got = {k: struct.unpack_from('<I', chk['body'], o)[0] for k, o in offs.items()}
+        want = {**self.original, **self.lab_original}; want.update({k: int(v) & 0xffffffff for k, v in changes.items()})
         if got != want: raise ValueError('internal check failed: the new file does not read back as intended')
+        edited = set()
+        for k in changes: edited.update(range(offs[k], offs[k] + 4))
+        nb = chk['body']; hash_at = testament.body_hash_offset(nb)
+        if len(nb) != len(self.body) or any(nb[i] != self.body[i] for i in range(len(nb)) if i not in edited and not (hash_at <= i < hash_at + 4)):
+            raise ValueError('internal check failed: bytes outside the edited fields changed')
         return data
 
 
@@ -192,7 +218,7 @@ def backup_and_write(save, data, backup_dir, changes):
     if read_bytes(save.path) != data: raise IOError('write verification failed; restore from ' + bak)
     with open(os.path.join(backup_dir, 'receipts.jsonl'), 'a', encoding='utf-8') as f:
         f.write(json.dumps(dict(time=stamp, file=save.path, kind=save.kind, backup=bak,
-                                changes={k: [save.original[k], int(v)] for k, v in changes.items()})) + '\n')
+                                changes={k: [{**save.original, **save.lab_original}[k], int(v)] for k, v in changes.items()})) + '\n')
     return bak
 
 
@@ -249,3 +275,63 @@ def loadout_from_save(path, items):
     s = Save(path, items); cur = s.values()
     return dict(name=os.path.splitext(os.path.basename(path))[0], saved=time.strftime('%Y-%m-%d %H:%M'), source=path,
                 slots=cur, names={k: item_name(items, k, v)[0] for k, v in cur.items()})
+
+
+# ------------------------------------------------------------------ LAB: the rest of the save (0x107 map, 2026-12-16)
+_NAMES = None
+def save_names():
+    """data/savemap_names.json: ship voice lines, weapon entity hashes, extra ids (id lists matched against the game data, 2026-12-16)"""
+    global _NAMES
+    if _NAMES is None:
+        p = os.path.join(HERE, 'data', 'savemap_names.json')
+        try: _NAMES = read_json(p)
+        except (OSError, ValueError): _NAMES = {}
+    return _NAMES
+
+
+def any_name(items, vid):
+    """name for an id from any list (items.json first, then the bigger savemap list)"""
+    n, k = item_name(items, '', vid)
+    if not n.startswith('unknown id'): return n + (' [%s]' % k if k and k not in n else '')
+    sn = save_names(); x = sn.get('ids', {}).get(str(vid)); kind = sn.get('kinds', {}).get(str(vid))
+    if x: return x + (' [%s]' % kind if kind and kind.lower() not in x.lower() else '')
+    return '(unnamed %s %d)' % (kind, vid) if kind else 'unknown id %d' % vid
+
+
+def seen_lists(save):
+    """-> [(label, [ids in first-seen order])] for a mapped save, else []"""
+    if not save.mapped: return []
+    b = save.body
+    return [(label, [v for v in struct.unpack_from('<%dI' % n, b, o) if v]) for _, label, o, n in SEEN_LISTS_107]
+
+
+def profile_data(save):
+    """-> dict of read-only blocks for the LAB views (mapped saves only). Times as text, ids with names."""
+    if not save.mapped: return {}
+    import datetime
+    b = save.body; u32 = lambda o: struct.unpack_from('<I', b, o)[0]; sn = save_names()
+    t = lambda x: datetime.datetime.fromtimestamp(x, datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+    war_now = struct.unpack_from('<d', b, 18919)[0]
+    d = dict(war_id=struct.unpack_from('<H', b, 8570)[0],
+             war_time='%.0f s into the war = %s' % (war_now, t(WAR_START + war_now)) if war_now > 0 else 'not set',
+             war_stamp=('%s' % t(WAR_START + u32(10626))) if u32(10626) else 'not set',
+             session_token='present (hidden: it holds account ids)' if b[571298] else 'empty')
+    wf = []
+    for k in range(512):
+        h, f = struct.unpack_from('<QQ', b, 563070 + 16 * k)
+        if h: wf.append((sn.get('weapon_entities', {}).get('%016x' % h, 'unknown weapon %016x' % h), f))
+    d['weapon_flags'] = wf
+    vo = []
+    for k in range(min(u32(553989), 512)):
+        i, v, tt, _ = struct.unpack_from('<IIII', b, 553993 + 16 * k)
+        if i: vo.append((re.sub(r'\{[^}]*\}', ' ', sn.get('vo_lines', {}).get(str(i), 'line %d' % i)).strip(), v, t(tt) if tt > 1.6e9 else ''))
+    d['voice_lines'] = vo
+    d['counters'] = [(i, c) for i, c in (struct.unpack_from('<II', b, 8053 + 8 * k) for k in range(64)) if i]
+    d['recent_ids'] = [v for v in struct.unpack_from('<10I', b, 10639) if v]
+    return d
+
+
+def lab_diff(a, b):
+    """two Save objects -> list of text lines: which mapped fields differ (uses savemap's field list)"""
+    import savemap
+    return savemap.diff(bytes(a.body), bytes(b.body))

@@ -31,7 +31,7 @@ CLOUD_STEPS = ('Cloud saves only take effect with this exact order:\n\n'
                '  3. Apply here (replaces testament_new.sav)\n  4. Start Steam\n'
                '  5. Enable Steam Cloud again\n  6. Start the game\n\n'
                'If Steam is running while the file is replaced, the game throws the file away and creates a default profile.')
-NOT_USED = ('These items have never been used on this profile, so the save gives no sign that you own them:\n\n%s\n\n'
+NOT_USED = ('These items are not in the game\'s "seen in the menus" lists of this profile, so the save gives no sign that you own them:\n\n%s\n\n'
             'If the game finds an item you do not own, there is a high chance it deletes the save and replaces it with a '
             'default B-01 profile. Continue anyway?')
 
@@ -78,7 +78,7 @@ class LoadoutPage(ttk.Frame):
     def _main(self):
         self.main = ttk.Frame(self, padding=(18, 4, 18, 4))
         left = ttk.Frame(self.main, style='Panel.TFrame', padding=(14, 8)); left.pack(side='left', fill='y')
-        ttk.Checkbutton(left, text='Only items this profile has used before', variable=self.seen_only, command=self.refill).grid(row=0, column=0, columnspan=2, sticky='w')
+        ttk.Checkbutton(left, text='Only items this profile has seen in its menus', variable=self.seen_only, command=self.refill).grid(row=0, column=0, columnspan=2, sticky='w')
         self.mbtn = ttk.Button(left, text='', style='Small.TButton', command=self.toggle_mission); self.mbtn.grid(row=0, column=2, sticky='e')
         row = 1; group = None
         for key, label, grp, cat in SLOTS:
@@ -94,7 +94,7 @@ class LoadoutPage(ttk.Frame):
                 b = ttk.Button(left, text='FILTER', style='Small.TButton', command=lambda k=key: self.filter_dialog(k)); b.grid(row=row, column=2, padx=(6, 0), sticky='e'); self.fbtn[key] = b
             self.combos[key] = cb; self.rows[key] = ws; row += 1
         right = ttk.Frame(self.main); right.pack(side='left', fill='both', expand=True, padx=(16, 0))
-        ttk.Label(right, text='Type in a box to filter, Up / Down + Enter to pick, or click a tile. A number is taken as a raw item id.   (!) = never used on this profile, so ownership is unknown.',
+        ttk.Label(right, text='Type in a box to filter, Up / Down + Enter to pick, or click a tile. A number is taken as a raw item id.   (!) = never seen in this profile\'s menus, so ownership is unknown.',
                   style='MutedBG.TLabel', wraplength=470, justify='left').pack(side='bottom', anchor='w', pady=(6, 0))
         self.canvas = tk.Canvas(right, bg=BG, highlightthickness=0, width=480, height=480); self.canvas.pack(fill='both', expand=True)
         self.canvas.bind('<Configure>', lambda e: self.draw()); self.canvas.bind('<Button-1>', self.click)
@@ -225,10 +225,10 @@ class LoadoutPage(ttk.Frame):
             messagebox.showwarning('Load', 'This save has format 0x%x, which is newer than the ones this tool was tested with. The slots were found, '
                                    'but treat writing as untested: keep the backup at hand, or use EXPORT COPY.' % self.save.version)
         if self.save.kind != self.kind.get(): self.kind.set(self.save.kind); self.path.set(p)
-        self.app.settings['source'] = self.save.kind; self.photos = {}
+        self.app.settings['source'] = self.save.kind; self.photos = {}; self.app.shared['save'] = self.save
         if not self.main.winfo_ismapped(): self.bottom.pack(side='bottom', fill='x'); self.main.pack(fill='both', expand=True)
         self.cat_refresh(); self.reset()
-        note = '' if self.save.seen else '  This profile has no usage history, so nothing can be marked (!).'
+        note = '' if self.save.seen else '  This profile has no "seen" history, so nothing can be marked (!).'
         self.app.say('Loaded %s save (format 0x%x): %s%s' % (self.save.kind, self.save.version, p, note))
 
     def reset(self):
@@ -273,7 +273,7 @@ class LoadoutPage(ttk.Frame):
         notes = []
         if perk: notes.append((perk.upper(), TEXT if not odd else ORANGE))
         if odd: notes.append(('%s IN %s SLOT' % (kind.upper(), key.upper()), ORANGE))
-        if unseen: notes.append(('(!) NOT USED BEFORE ON THIS PROFILE', RED))
+        if unseen: notes.append(('(!) NEVER SEEN IN THIS PROFILE\'S MENUS', RED))
         nb = 13 * len(notes)
         room = (w - 16, h - 58 - nb); img = None
         if h > 96 and vid:   # picture by id, else by name (images/titles/viper_commando.png)

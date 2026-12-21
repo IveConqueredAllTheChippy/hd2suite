@@ -5,7 +5,8 @@ hd2suite / app.py - the window shell. Tools are modules: every file in modules/ 
     MODULE = dict(name='LOADOUT', order=10, factory=lambda parent, app: <tk widget>)
 
 gets a button in the left bar. The shell provides the theme (theme.py), a status line (app.say) and
-settings stored in settings.json next to this file (app.settings / app.folder(name) / app.save_settings()).
+settings stored in settings.json next to this file (app.settings / app.folder(name) / app.save_settings()), and
+app.shared (LOADOUT puts the loaded Save under 'save' so LAB can use it).
 
 test option:  app.py --open <save file>
 """
@@ -18,7 +19,7 @@ sys.path.insert(0, HERE)
 import theme
 from theme import PANEL, YELLOW, MUTED, TEXT, FONT
 
-VERSION = '0.3.2'
+VERSION = '0.4.0'
 DEFAULTS = dict(backups='backups', loadouts='loadouts', images='images', dumps='dumps',
                 show_mission_fields=False, warn_not_used_before=True, source='local')
 
@@ -37,7 +38,7 @@ class App(tk.Tk):
     def __init__(self, argv=()):
         super().__init__()
         self.title('Helldivers 2 - mod tools %s' % VERSION); self.minsize(1180, 740); self.geometry('1300x800')
-        self.argv = list(argv); self.settings = dict(DEFAULTS); self.settings_path = os.path.join(HERE, 'settings.json')
+        self.argv = list(argv); self.shared = {}; self.settings = dict(DEFAULTS); self.settings_path = os.path.join(HERE, 'settings.json')
         try:
             with open(self.settings_path, encoding='utf-8') as f: self.settings.update(json.load(f))
         except (OSError, ValueError): pass      # no settings file yet, or a broken one: defaults
